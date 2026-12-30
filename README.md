@@ -4,7 +4,6 @@
 
 🎓 BTS SIO option SLAM obtenu en 2026 · TP CDA (niveau 6) chez SJT Formation, Colombes  
 📍 Paris, Île-de-France  
-🎯 **À la recherche d’un stage du 14 juin au 27 août 2027**
 
 J’aime transformer des idées en applications utiles et progresser sur des projets concrets, du front-end au back-end. Ce profil présente les réalisations et exercices qui jalonnent mon parcours.
 
